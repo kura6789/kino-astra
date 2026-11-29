@@ -1,0 +1,12 @@
+{
+  "domain": "kino_oborniki",
+  "name": "Kino - repertuar (bilety24)",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://kulturalne-oborniki.bilety24.pl/repertuar/",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "requirements": ["beautifulsoup4>=4.12"],
+  "version": "0.1.0"
+}
