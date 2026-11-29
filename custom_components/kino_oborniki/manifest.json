@@ -1,0 +1,20 @@
+{
+  "domain": "kino_oborniki",
+  "name": "Kino - repertuar (bilety24)",
+  "codeowners": [
+    "@kura6789"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "panel_custom"
+  ],
+  "documentation": "https://github.com/kura6789/kino-astra",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "requirements": [
+    "beautifulsoup4>=4.12"
+  ],
+  "version": "0.2.0",
+  "issue_tracker": "https://github.com/kura6789/kino-astra/issues"
+}
