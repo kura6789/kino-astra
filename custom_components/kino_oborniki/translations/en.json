@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cinema schedule (bilety24)",
+        "data": {
+          "name": "Name",
+          "url": "Schedule page URL",
+          "days": "Days ahead",
+          "calendar": "Add a calendar entity (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the site"
+    },
+    "abort": {
+      "already_configured": "This schedule is already added"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "days": "Days ahead",
+          "calendar": "Add a calendar entity (optional)"
+        }
+      }
+    }
+  }
+}
